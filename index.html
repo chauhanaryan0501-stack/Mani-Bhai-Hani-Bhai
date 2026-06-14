@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mani Bhai Hani Bhai Restaurant | Snacks, Sweets & Bakery in Baghpat</title>
+  <meta name="description" content="Mani Bhai Hani Bhai Restaurant — fast food, snacks, sweets and bakery in Baghpat, UP. Dine-in, drive-through and delivery available. Rated 4.1 stars by 269 customers." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23E07B2A%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22>M</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/@tabler/icons-webfont/2.47.0/tabler-icons.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --saffron: #E07B2A;
+      --saffron-light: #FDF3E7;
+      --saffron-dark: #B5601A;
+      --green: #2E6B3E;
+      --cream: #FDFAF5;
+      --ink: #1A1410;
+      --muted: #6B5A4E;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--cream); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .site { max-width: 1000px; margin: 0 auto; }
+
+    /* NAV */
+    nav { background: var(--ink); padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 50; }
+    .nav-logo { font-family: 'Playfair Display', serif; color: var(--saffron); font-size: 20px; line-height: 1.2; text-decoration: none; }
+    .nav-logo span { display: block; font-size: 10px; color: #aaa; font-family: 'Inter', sans-serif; font-weight: 400; letter-spacing: 2px; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a { color: #ccc; text-decoration: none; font-size: 14px; letter-spacing: 0.5px; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--saffron); }
+    .nav-call { background: var(--saffron); color: #fff !important; padding: 8px 18px; border-radius: 4px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+    .nav-call:hover { background: var(--saffron-dark); }
+    .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 24px; cursor: pointer; }
+
+    /* HERO */
+    .hero { background: var(--ink); padding: 64px 24px 72px; text-align: center; }
+    .hero-badge { display: inline-block; background: var(--saffron); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 6px 16px; border-radius: 2px; margin-bottom: 24px; }
+    .hero h1 { font-family: 'Playfair Display', serif; color: #fff; font-size: 52px; line-height: 1.15; margin-bottom: 12px; }
+    .hero h1 em { color: var(--saffron); font-style: normal; }
+    .hero-hindi { color: #aaa; font-size: 16px; margin-bottom: 24px; letter-spacing: 0.5px; }
+    .hero-desc { color: #bbb; font-size: 17px; max-width: 480px; margin: 0 auto 32px; line-height: 1.7; }
+    .hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: var(--saffron); color: #fff; border: none; padding: 14px 28px; font-size: 15px; font-weight: 600; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background 0.2s; }
+    .btn-primary:hover { background: var(--saffron-dark); }
+    .btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 14px 28px; font-size: 15px; font-weight: 500; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: border-color 0.2s, color 0.2s; }
+    .btn-outline:hover { border-color: var(--saffron); color: var(--saffron); }
+
+    /* INFO STRIP */
+    .info-strip { background: var(--saffron); display: flex; justify-content: center; flex-wrap: wrap; }
+    .info-item { padding: 14px 32px; color: #fff; font-size: 13px; display: flex; align-items: center; gap: 8px; border-right: 1px solid rgba(255,255,255,0.25); }
+    .info-item:last-child { border-right: none; }
+    .info-item i { font-size: 17px; }
+    .info-item strong { font-weight: 600; }
+
+    /* SECTION COMMON */
+    .section { padding: 64px 24px; }
+    .section-inner { max-width: 880px; margin: 0 auto; }
+    .section-label { font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--saffron); margin-bottom: 8px; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: 32px; color: var(--ink); margin-bottom: 24px; }
+    .divider { width: 48px; height: 3px; background: var(--saffron); margin-bottom: 28px; }
+
+    /* ABOUT */
+    .about { background: var(--cream); }
+    .about-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 8px; }
+    .about-card { background: #fff; border: 0.5px solid #E8E0D8; border-radius: 8px; padding: 24px 20px; transition: transform 0.2s, box-shadow 0.2s; }
+    .about-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+    .about-card i { font-size: 26px; color: var(--saffron); margin-bottom: 12px; display: block; }
+    .about-card h3 { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+    .about-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .about-text { font-size: 16px; color: var(--muted); line-height: 1.8; margin-bottom: 28px; max-width: 640px; }
+
+    /* MENU */
+    .menu { background: #fff; }
+    .menu-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .menu-section-head { background: var(--ink); color: var(--saffron); font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 10px 16px; border-radius: 4px; margin: 0 0 14px; display: inline-block; }
+    .menu-table { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+    .menu-table th { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; padding: 6px 10px; border-bottom: 1px solid #F0E8DF; text-align: right; }
+    .menu-table th:first-child { text-align: left; }
+    .menu-table td { padding: 12px 10px; font-size: 15px; border-bottom: 0.5px solid #F5EFE8; vertical-align: middle; }
+    .menu-table td:first-child { color: var(--ink); font-weight: 400; display: flex; align-items: center; }
+    .menu-table td:not(:first-child) { text-align: right; color: var(--saffron-dark); font-weight: 600; font-size: 14px; }
+    .menu-table tr:last-child td { border-bottom: none; }
+    .menu-table tr:hover td { background: var(--saffron-light); }
+    .veg-dot { display: inline-block; width: 9px; height: 9px; background: var(--green); border-radius: 50%; margin-right: 8px; flex-shrink: 0; }
+    .menu-note { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 16px; padding: 12px 16px; background: var(--saffron-light); border-radius: 4px; border-left: 3px solid var(--saffron); grid-column: 1 / -1; }
+
+    /* REVIEWS */
+    .reviews { background: var(--cream); }
+    .rating-hero { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+    .rating-number { font-family: 'Playfair Display', serif; font-size: 56px; color: var(--ink); }
+    .stars { color: var(--saffron); font-size: 20px; letter-spacing: 2px; }
+    .rating-count { font-size: 14px; color: var(--muted); }
+    .reviews-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
+    .review-card { background: #fff; border: 0.5px solid #E8E0D8; border-radius: 8px; padding: 18px; }
+    .review-top { display: flex; justify-content: space-between; margin-bottom: 10px; }
+    .reviewer { font-size: 14px; font-weight: 600; color: var(--ink); }
+    .review-stars { font-size: 12px; color: var(--saffron); }
+    .review-text { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .reviews-cta { margin-top: 28px; text-align: center; }
+    .reviews-cta a { color: var(--saffron-dark); font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .reviews-cta a:hover { text-decoration: underline; }
+
+    /* CONTACT */
+    .contact { background: var(--ink); padding: 64px 24px; }
+    .contact .section-title { color: #fff; }
+    .contact .section-label { color: var(--saffron); }
+    .contact-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .contact-item { display: flex; gap: 14px; align-items: flex-start; }
+    .contact-item a { text-decoration: none; }
+    .contact-icon { width: 40px; height: 40px; background: rgba(224,123,42,0.15); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-icon i { font-size: 19px; color: var(--saffron); }
+    .contact-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .contact-value { font-size: 15px; color: #ddd; line-height: 1.5; }
+    .contact-value:hover { color: var(--saffron); }
+    .map-embed { border-radius: 8px; overflow: hidden; border: 0.5px solid rgba(255,255,255,0.15); height: 100%; min-height: 280px; }
+    .map-embed iframe { width: 100%; height: 100%; border: 0; display: block; min-height: 280px; }
+
+    /* FOOTER */
+    footer { background: #0E0C09; padding: 24px; text-align: center; }
+    footer p { font-size: 13px; color: #666; }
+    footer span { color: var(--saffron); }
+    footer .footer-links { margin-top: 8px; display: flex; gap: 16px; justify-content: center; }
+    footer .footer-links a { font-size: 12px; color: #888; text-decoration: none; }
+    footer .footer-links a:hover { color: var(--saffron); }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 28px; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,0.2); z-index: 100; transition: transform 0.2s; }
+    .whatsapp-float:hover { transform: scale(1.08); }
+
+    /* RESPONSIVE */
+    @media (max-width: 860px) {
+      .about-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+      .contact-wrap { grid-template-columns: 1fr; }
+      .menu-cols { grid-template-columns: 1fr; gap: 32px; }
+      .hero h1 { font-size: 42px; }
+    }
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+      .nav-links.open { display: flex; position: absolute; top: 100%; left: 0; right: 0; background: var(--ink); flex-direction: column; padding: 16px 24px; gap: 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+      .about-grid { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 36px; }
+      .hero-desc { font-size: 15px; }
+      .section { padding: 48px 20px; }
+      .section-title { font-size: 26px; }
+      .info-item { padding: 12px 18px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">
+    Mani Bhai Hani Bhai
+    <span>Snacks · Sweets · Bakery · Baghpat</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+919897901799" class="nav-call"><i class="ti ti-phone"></i> Call now</a>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="ti ti-menu-2"></i></button>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">Est. Baghpat &middot; UP</div>
+  <h1>Swad jo <em>yaad rahe</em></h1>
+  <div class="hero-hindi">मणि भाई हानि भाई रेस्टोरेंट</div>
+  <p class="hero-desc">Hot, fresh, and starting at affordable prices &mdash; because great food shouldn't cost a fortune.</p>
+  <div class="hero-actions">
+    <a href="#menu" class="btn-primary"><i class="ti ti-tools-kitchen-2"></i> See our menu</a>
+    <a href="#contact" class="btn-outline"><i class="ti ti-map-pin" aria-hidden="true"></i> Find us</a>
+  </div>
+</div>
+
+<div class="info-strip">
+  <div class="info-item"><i class="ti ti-clock" aria-hidden="true"></i> <strong>Opens 7:30 AM</strong></div>
+  <div class="info-item"><i class="ti ti-motorbike" aria-hidden="true"></i> <strong>Delivery</strong> available</div>
+  <div class="info-item"><i class="ti ti-currency-rupee" aria-hidden="true"></i> <strong>&#8377;15&ndash;&#8377;200</strong> per person</div>
+</div>
+
+<div class="section about">
+  <div class="section-inner">
+    <div class="section-label">Who we are</div>
+    <div class="section-title">Simple food, honest prices</div>
+    <div class="divider"></div>
+    <p class="about-text">At Mani Bhai Hani Bhai, we believe the best meal is one that's made with care and served with a smile. Dine in, drive through, or get it delivered &mdash; we're here to make your day a little tastier.</p>
+    <div class="about-grid">
+      <div class="about-card">
+        <i class="ti ti-building-store" aria-hidden="true"></i>
+        <h3>Dine-in</h3>
+        <p>Comfortable seating right here in Baghpat. Come as you are.</p>
+      </div>
+      <div class="about-card">
+        <i class="ti ti-car" aria-hidden="true"></i>
+        <h3>Drive-through</h3>
+        <p>Quick and easy. Grab your order without stepping out.</p>
+      </div>
+      <div class="about-card">
+        <i class="ti ti-motorbike" aria-hidden="true"></i>
+        <h3>Delivery</h3>
+        <p>Hot food straight to your door across Baghpat.</p>
+      </div>
+      <div class="about-card">
+        <i class="ti ti-coin" aria-hidden="true"></i>
+        <h3>Budget-friendly</h3>
+        <p>Quality you can afford, every single day.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="menu" class="section menu">
+  <div class="section-inner">
+    <div class="section-label">What we serve</div>
+    <div class="section-title">Our menu</div>
+    <div class="divider"></div>
+
+    <div class="menu-cols">
+      <div>
+        <div class="menu-section-head">Snacks</div>
+        <table class="menu-table">
+          <thead><tr><th>Item</th><th>Price (&#8377;)</th></tr></thead>
+          <tbody>
+            <tr><td><span class="veg-dot"></span>Chole Bhature</td><td>60</td></tr>
+            <tr><td><span class="veg-dot"></span>Paneer Pakora</td><td>55</td></tr>
+            <tr><td><span class="veg-dot"></span>Bread Pakora</td><td>45</td></tr>
+            <tr><td><span class="veg-dot"></span>Samosa</td><td>15</td></tr>
+            <tr><td><span class="veg-dot"></span>Samosa Dahi Chole</td><td>30</td></tr>
+            <tr><td><span class="veg-dot"></span>Dhokla</td><td>30</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div>
+        <div class="menu-section-head">Indo-Chinese</div>
+        <table class="menu-table">
+          <thead><tr><th>Item</th><th>Half (&#8377;)</th><th>Full (&#8377;)</th></tr></thead>
+          <tbody>
+            <tr><td><span class="veg-dot"></span>Chilli Potato Veg</td><td>50</td><td>90</td></tr>
+            <tr><td><span class="veg-dot"></span>Chowmein</td><td>40</td><td>80</td></tr>
+            <tr><td><span class="veg-dot"></span>Chowmein Butter Veg</td><td>60</td><td>100</td></tr>
+            <tr><td><span class="veg-dot"></span>Chowmein Paneer Veg</td><td>70</td><td>120</td></tr>
+            <tr><td><span class="veg-dot"></span>Chowmein Butter Paneer</td><td>90</td><td>130</td></tr>
+            <tr><td><span class="veg-dot"></span>Burger</td><td colspan="2" style="text-align:right; color:var(--saffron-dark); font-weight:600;">50</td></tr>
+            <tr><td><span class="veg-dot"></span>Sandwich</td><td colspan="2" style="text-align:right; color:var(--saffron-dark); font-weight:600;">50</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="menu-note">Without onion chowmein also available on request.</div>
+    </div>
+  </div>
+</div>
+
+<div id="reviews" class="section reviews">
+  <div class="section-inner">
+    <div class="section-label">What people say</div>
+    <div class="section-title">Customer reviews</div>
+    <div class="divider"></div>
+    <div class="rating-hero">
+      <span class="rating-number">4.1</span>
+      <div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <div class="rating-count">Based on 269 Google reviews</div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-top"><span class="reviewer">Rahul S.</span><span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+        <p class="review-text">&ldquo;Best samosas in Baghpat! The price is unbeatable and the taste is amazing. Will keep coming back.&rdquo;</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><span class="reviewer">Priya K.</span><span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+        <p class="review-text">&ldquo;Quick service and really fresh food. Love that they have a drive-through &mdash; so convenient!&rdquo;</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><span class="reviewer">Amit V.</span><span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+        <p class="review-text">&ldquo;Pocket-friendly and delicious. The chowmein is great value for money. Highly recommended.&rdquo;</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><span class="reviewer">Sunita R.</span><span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+        <p class="review-text">&ldquo;Nice little place for a quick bite. Staff is friendly and the food is always hot and fresh.&rdquo;</p>
+      </div>
+    </div>
+    <div class="reviews-cta">
+      <a href="https://www.google.com/maps/place/Mani+Bhai+Hani+Bhai+Restaurant/@28.9440752,77.2208553,3a,75y,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAglCf1Zqi3gE!2e10!3e12" target="_blank" rel="noopener">
+        Read more reviews on Google <i class="ti ti-external-link"></i>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div id="contact" class="contact">
+  <div class="section-inner">
+    <div class="section-label">Get in touch</div>
+    <div class="section-title">Visit us</div>
+    <div class="divider" style="background: rgba(224,123,42,0.5);"></div>
+    <div class="contact-wrap">
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-label">Address</div>
+            <a class="contact-value" href="https://maps.app.goo.gl/?q=W6VC%2BJ8+Baghpat,+Uttar+Pradesh" target="_blank" rel="noopener">SH 57, Old Town, Katipura<br>Baghpat, UP 250609</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-phone" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <a class="contact-value" href="tel:+919897901799">098979 01799</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-clock" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Opens 7:30 AM daily<br>Closing time varies</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="ti ti-map" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-label">Plus code</div>
+            <a class="contact-value" href="https://maps.app.goo.gl/?q=W6VC%2BJ8+Baghpat,+Uttar+Pradesh" target="_blank" rel="noopener">W6VC+J8 Baghpat<br>Uttar Pradesh</a>
+          </div>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://maps.google.com/maps?q=28.9440752,77.2208553&z=16&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Map showing Mani Bhai Hani Bhai Restaurant location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 <span>Mani Bhai Hani Bhai Restaurant</span> &middot; Baghpat, Uttar Pradesh</p>
+  <div class="footer-links">
+    <a href="tel:+919897901799">Call</a>
+    <a href="https://maps.app.goo.gl/?q=W6VC%2BJ8+Baghpat,+Uttar+Pradesh" target="_blank" rel="noopener">Directions</a>
+    <a href="#menu">Menu</a>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/919897901799" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="ti ti-brand-whatsapp"></i>
+</a>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => {
+    links.classList.toggle('open');
+  });
+  links.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => links.classList.remove('open'));
+  });
+</script>
+
+</body>
+</html>
